@@ -98,3 +98,7 @@ docs/CONTRACT.md     the internal API contract every module follows
 
 **What "sealed" means here.** The date is enforced by the app, and letters you receive stay encrypted on disk until they are opened. A determined person with full access to the phone, or who changes the device clock, could get around it. Timeleaf is a promise kept by design, not a bank vault.
 
+
+## License
+
+The code is under the [GNU GPL v3](LICENSE). The app's name and icon aren't part of that license.
