@@ -44,7 +44,7 @@ function is not listed here (or in an existing file under `Timeleaf/Core`,
   use `String(localized: "…")`. Use interpolation inside one literal
   (`Text("Opens in \(phrase)")`), never concatenate sentence fragments.
 - Syntax check every file you write (SwiftUI can't type-check on Linux, but parse can):
-  `docker run --rm -v /home/user/Bruce-the-frist:/src -w /src swift:6.1-noble swiftc -parse <paths…>`
+  `docker run --rm -v "$PWD":/src -w /src swift:6.1-noble swiftc -parse <paths…>`
 
 ## Folder ownership
 
